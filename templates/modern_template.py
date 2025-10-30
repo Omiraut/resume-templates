@@ -1,7 +1,7 @@
 from docx import Document
 from docx.shared import Pt, Inches
 
-def create_resume(data, filename='resume_modern.docx'):
+def create_resume(data, filename ):
     doc = Document()
     doc.styles['Normal'].font.name = 'Calibri'
     doc.styles['Normal'].font.size = Pt(11)

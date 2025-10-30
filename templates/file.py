@@ -1,28 +1,17 @@
-# Project structure suggestion
+# Project structure 
 # ├── app.py
 # ├── templates/
+# │   ├── __init__.py
 # │   ├── classic_template.py
-# │   ├── modern_template.py
+# │   ├── creative_template.py
 # │   ├── designer_template.py
-# │   └── minimal_template.py
+# │   └── developer_template.py
+# │   ├── minimal_template.py
+# │   ├── modern_template.py
+# │   └── professional_template.py
+# |   └── resume_helper.py
+# |   └── spacialist_template.py
+# │   ├── technical_template.py  
 # └── data/
-#     └── sample_data.py
-
-# Each template file defines a `create_resume(data, filename)` function.
-
-# ===================== classic_template.py =====================
-
-
-# ===================== modern_template.py =====================
-
-
-# ===================== designer_template.py =====================
-
-# ===================== minimal_template.py =====================
-
-
-# ===================== sample_data.py =====================
-
-
-# ===================== app.py =====================
+#     └── sample_new.py
 
